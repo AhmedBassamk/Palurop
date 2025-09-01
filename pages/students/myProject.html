@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palvrop main</title>
+  <link rel="stylesheet" href="../../assets/css/input.css">
+  <link rel="stylesheet" href="../../assets/output.css">
+  <link rel="stylesheet" href="../../assets/css/all.css">
+  <link rel="stylesheet" href="../../assets/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../../assets/css/hover-min.css">
+  <style>
+
+  </style>
+</head>
+
+<body class="bg-[#FBFCFD] h-screen">
+  <div class="loader fixed top-0 left-0 right-0 bottom-0 bg-[#051632] flex justify-center items-center z-50">
+    <img src="../../assets/images/0svglogo.png" height="15%" width="15%" id="loader" alt="">
+  </div>
+  <header class="bg-[#F5F5F5] fixed top-0 left-0 right-0 h-32 flex justify-center items-center z-20">
+    <div class="container mx-auto flex justify-between items-center" data-aos="fade-in">
+      <div class="left flex justify-between items-center gap-10">
+        <div class="logo"> <img src="../../assets/images/logo.png" class="w-20 " alt=""> </div>
+        <div class="links hidden  justify-start items-center gap-4 md:flex">
+         <a href="" class="text-[#051632] text-xs hvr-underline-from-center lg:text-base">About Us</a>
+          <a href="" class="text-[#051632] text-xs hvr-underline-from-center lg:text-base">Success Stories</a>
+          <a href="" class="text-[#051632] text-xs hvr-underline-from-center lg:text-base">Contact Us</a>
+          <a href="" class="text-[#051632] text-xs hvr-underline-from-center lg:text-base">Active Projects</a>
+          <a href="" class="text-[#051632] text-xs hvr-underline-from-center lg:text-base">Projects Seeking Partners</a>
+          <a href="" class="text-[#051632] text-xs hvr-underline-from-center lg:text-base">Profile</a>
+        </div>
+        <span class="notify cursor-pointer relative">
+          <img src="../../assets/images/Notification_.svg" alt="">
+          <div class="bg-white notify_card hidden rounded-lg shadow-lg p-6 h-80 overflow-y-auto w-[350px] md:w-[701px]  absolute top-12 -right-[210px] md:right-0">
+            <h2 class="text-[#357BAF] font-bold text-xl text-center mb-4">Notification</h2>
+
+            <div class="border-b-2">
+              <div class="flex items-start p-4 bg-gray-100 rounded-lg my-2">
+                <img src="../../assets/images/logo.png" alt="Icon" class="w-10 h-10 mr-3">
+                <div>
+                  <p class="text-sm text-gray-600 mb-1 text-start">
+                    <span class="font-semibold">Supervisor Ahmed Mohamed</span> sent you a request to join a research
+                    project entitled
+                    <span class="font-semibold">Project Absorbing prime</span>
+                  </p>
+                  <span class="text-xs text-gray-500 block w-full text-start">23 April-2023</span>
+                  <div class="felx justify-start items-center mt-3 gap-3">
+                    <button class="bg-[#00C16F] text-white rounded w-fit h-fit p-2 md:w-[114px] md:h-[48px]">Accept</button>
+                    <button class="bg-[#FF0C0C] text-white rounded w-fit h-fit p-2 md:w-[114px] md:h-[48px]">Reject</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="border-b-2">
+              <div class="flex items-start p-4 rounded-lg my-2">
+                <img src="../../assets/images/logo.png" alt="Icon" class="w-10 h-10 mr-3">
+                <div>
+                  <p class="text-sm text-gray-600 mb-1 text-start">
+                    <span class="font-semibold">Supervisor Ahmed Mohamed</span> sent you a request to join a research
+                    project entitled
+                    <span class="font-semibold">Project Absorbing prime</span>
+                  </p>
+                  <span class="text-xs text-gray-500 block w-full text-start">23 April-2023</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="border-b-2">
+              <div class="flex items-start p-4 rounded-lg"><img src="../../assets/images/logo.png" alt="Icon"
+                  class="w-10 h-10 mr-3">
+                <div>
+                  <p class="text-sm text-gray-600 mb-1 text-start">
+                    <span class="font-semibold">Supervisor Ahmed Mohamed</span> sent you a request to join a research
+                    project entitled
+                    <span class="font-semibold">Project Absorbing prime</span>
+                  </p>
+                  <span class="text-xs text-gray-500 block w-full text-start">23 April-2023</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </span>
+      </div>
+
+      <div class="right flex justify-start items-center gap-2">
+        <button class="block hvr-bounce-out bg-[#FC4B4B] w-28 h-10 text-[#fff] rounded-md mx-auto mt-2" style="box-shadow: 0px 0px 4px 0px #00000029
+">Sign Out</button>
+        <button class="hamburger block translate-y-1 md:hidden" type="button">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div
+    class="mobile_menu bg-[#051632] w-1/2 py-4 rounded-s fixed right-0 top-32 bottom-0 z-20 transition-all duration-200 translate-x-full ">
+    <div class="links flex flex-col justify-start items-center">
+      <a href=""
+        class="text-white transition-all duration-200 hover:bg-white w-full text-center hover:text-[#051632] p-3">About
+        us</a>
+      <a href=""
+        class="text-white transition-all duration-200 hover:bg-white w-full text-center hover:text-[#051632] p-3">Success
+        Stories</a>
+      <a href=""
+        class="text-white transition-all duration-200 hover:bg-white w-full text-center hover:text-[#051632] p-3">Contact
+        us</a>
+      <a href=""
+        class="text-white transition-all duration-200 hover:bg-white w-full text-center hover:text-[#051632] p-3">Active
+        Projects</a>
+      <a href=""
+        class="text-white transition-all duration-200 hover:bg-white w-full text-center hover:text-[#051632] p-3">Projects
+        Seeking Partners</a>
+    </div>
+  </div>
+  <main class="mt-44">
+    <div class="container mx-auto">
+      <div class="flex justify-between items-center py-5">
+        <h2 class="font-semibold text-3xl text-[#357BAF]">My Project</h2>
+      </div>
+      <div class="projectsSection flex justify-center items-center mt-8 mb-10" data-aos="fade-up">
+
+        <div class="noProject hidden">
+          <img src="../../assets/images/myProject.png" class="w-[362px] h-[262px]" alt="">
+          <p class="text-center font-[600] text-xl mt-6">There Are No Projects</p>
+        </div>
+        <div class="projects w-full">
+          <div class="bg-white p-6 rounded-md shadow-md" data-aos="fade-in">
+            <div class="overflow-x-auto mt-5">
+              <table class="w-max md:w-full table-auto border-collapse">
+                <thead>
+                  <tr class="text-[#051632] text-sm">
+                    <th class="py-3 px-4 text-start">Project Name</th>
+                    <th class="py-3 px-4 text-start flex justify-start items-center gap-1">Start Date <img src="../../assets/images/Swap.svg" alt="" class="mx-1"></th>
+                    <th class="py-3 px-4 text-start">End Date</th>
+                    <th class="py-3 px-4 text-start">Palestinian Supervisor</th>
+                    <th class="py-3 px-4 text-start">External Supervisor</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="hover:bg-gray-100">
+                    <td class="p-4 underline"><a href="">Absorbing prime-like Generalizations of prime ideals </a></td>
+                    <td class="p-4">11:00 am</td>
+                    <td class="p-4">01:00 pm</td>
+                    <td class="p-4">Dr. Khalid Adarbeh</td>
+                    <td class="p-4">Amad haj</td>
+                  </tr>
+                  <tr class="hover:bg-gray-100">
+                    <td class="p-4 underline text-[#969696]"><a href="">Absorbing prime-like Generalizations of prime ideals </a></td>
+                    <td class="p-4 text-[#969696]">11:00 am</td>
+                    <td class="p-4 text-[#969696]">01:00 pm</td>
+                    <td class="p-4 text-[#969696]">Dr. Khalid Adarbeh</td>
+                    <td class="p-4 text-[#969696]">Amad haj</td>
+                  </tr>
+                  <tr class="hover:bg-gray-100">
+                    <td class="p-4 underline text-[#969696]"><a href="">Absorbing prime-like Generalizations of prime ideals </a></td>
+                    <td class="p-4 text-[#969696]">11:00 am</td>
+                    <td class="p-4 text-[#969696]">01:00 pm</td>
+                    <td class="p-4 text-[#969696]">Dr. Khalid Adarbeh</td>
+                    <td class="p-4 text-[#969696]">Amad haj</td>
+                  </tr>
+                  <tr class="hover:bg-gray-100">
+                    <td class="p-4 underline text-[#969696]"><a href="">Absorbing prime-like Generalizations of prime ideals </a></td>
+                    <td class="p-4 text-[#969696]">11:00 am</td>
+                    <td class="p-4 text-[#969696]">01:00 pm</td>
+                    <td class="p-4 text-[#969696]">Dr. Khalid Adarbeh</td>
+                    <td class="p-4 text-[#969696]">Amad haj</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+              <button class="block bg-[#357BAF] w-28 h-10 text-white rounded-md mx-auto mt-2" style="box-shadow: 0px 0px 4px 0px #00000029;
+">See More</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <footer class="bg-[#051632] overflow-hidden">
+      <div class="container mx-auto py-8 flex flex-col sm:items-start sm:flex-row justify-between items-center gap-5">
+         <div class="tpu w-fit flex flex-col items-center md:items-start gap-3">
+          <img src="../../assets/images/0svglogo.png" class="w-[88px] h-[98px]" alt="">
+          <p class="text-white w-60">The Palestinian Undergraduate Research Opportunity Program is a new venture
+            designed to foster</p>
+        </div>
+       <div class="ql w-fit text-center md:text-start">
+          <p class="text-white text-lg">Quick links</p>
+          <div class="flex flex-col gap-2 mt-3">
+            <a href="" class="text-white">Active Projects</a>
+            <a href="" class="text-white">Projects Seeking Partners</a>
+            <a href="" class="text-white">Contact Us</a>
+          </div>
+        </div>
+        <div class="ci w-fit text-center">
+          <p class="text-white text-lg">Contact information</p>
+          <div class="flex flex-col gap-2 mt-3">
+            <a href="" class="text-white flex justify-start items-center gap-2"><img src="../../assets/images/Message.svg" alt=""> purop@birzeit.edu</a>
+            <a href="" class="text-white flex justify-start items-center gap-2"><i class="fas fa-phone-alt"></i> +97022982040</a>
+            <a href="" class="text-white flex justify-start items-center gap-2"><i class="fas fa-phone-alt"></i> +97022982002</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <script src="../../assets/js/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+    integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="../../assets/js/script.js"></script>
+</body>
+
+</html>

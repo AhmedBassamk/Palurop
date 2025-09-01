@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palurop - Sign Up</title>
+    <link rel="stylesheet" href="../../assets/css/input.css">
+    <link rel="stylesheet" href="../../assets/output.css">
+    <link rel="stylesheet" href="../../assets/css/all.css">
+    <link rel="stylesheet" href="../../assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-[#FBFCFD] w-full">
+    <div class="loader fixed top-0 left-0 right-0 bottom-0 bg-[#051632] flex justify-center items-center z-20">
+        <img src="../../assets/images/0svglogo.png" height="15%" width="15%" id="loader" alt="">
+    </div>
+    <div class="container mx-auto my-20 flex justify-center items-center">
+        <div class="signIn w-full">
+            <form action="" class="w-full sm:w-1/2 mx-auto">
+                <h1 class="text-[#357BAF] font-medium text-4xl mb-12">Sign Up</h1>
+                <div class="relative w-full mx-auto z-10" >
+                    <button id="userTypeButton" type="button" class="w-full px-4 py-3 mb-3 text-left border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                      <span id="selectedOption">Select User Type</span>
+                      <svg class="w-5 h-5 absolute top-1/2 right-4 transform -translate-y-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                      </svg>
+                    </button>
+                    <div id="userTypeDropdown" class="hidden absolute w-full mt-2 bg-white border border-gray-200 rounded-lg shadow-lg z-10">
+                      <label class="flex items-center px-4 py-2 cursor-pointer hover:bg-gray-100">
+                        <input type="radio" name="userType" value="Student" class="form-radio text-blue-500">
+                        <span class="ml-2">Student</span>
+                      </label>
+                      <label class="flex items-center px-4 py-2 cursor-pointer hover:bg-gray-100">
+                        <input type="radio" name="userType" value="External Supervisor" class="form-radio text-blue-500">
+                        <span class="ml-2">External Supervisor</span>
+                      </label>
+                      <label class="flex items-center px-4 py-2 cursor-pointer hover:bg-gray-100">
+                        <input type="radio" name="userType" value="Palestinian Supervisor" class="form-radio form-radio_pal text-blue-500">
+                        <span class="ml-2">Palestinian Supervisor</span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="sign-input mb-3 flex flex-wrap sm:flex-nowrap justify-between items-center gap-2">
+                    <div class="input w-full sm:w-1/2" >
+                        <label for="">First Name</label>
+                        <input type="text" name="" placeholder="First Name" class="mt-2 border border-gray-200 py-2 px-4 rounded-md w-full" style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                    </div>
+                    <div class="input w-full sm:w-1/2" >
+                        <label for="">Last Name</label>
+                        <input type="text" name="" placeholder="Last Name" class="mt-2 border border-gray-200 py-2 px-4 rounded-md w-full" style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                    </div>
+                </div>
+                <div class="sign-input mb-3">
+                    <label for="">University</label>
+                   <select name="" class="border mt-2 border-gray-200 w-full py-2 px-4 rounded-md mb-3" id="" style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                    <option value="">University</option>
+                    <option value="">IUG</option>
+                    <option value="">AZR</option>
+                </select>
+                </div>
+                <div class="sign-input mb-3">
+                    <label for="">Research field</label>
+                <select name="" class="border mt-2 border-gray-200 w-full py-2 px-4 rounded-md mb-3" id="" style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                    <option value="">Research field</option>
+                    <option value="">IUG</option>
+                    <option value="">AZR</option>
+                </select>
+                </div>
+                <div class="bio sign-input mb-3">
+                    <label for="">Short Bio</label>
+                    <textarea name="" id="" class="border mt-2 border-gray-200 w-full py-2 px-4 rounded-md mb-3" placeholder="Enter your bio"></textarea>
+                </div>
+                <div class="p_number sign-input mb-3" >
+                    <label for="">Phone Number</label>
+                    <input type="text" class="mt-2 border border-gray-200 w-full py-2 px-4 rounded-md" name="" placeholder="Enter Phone Number" style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                </div>
+                <div class="sign-input mb-3" >
+                    <label for="">Email</label>
+                    <input type="text" class="mt-2 border border-gray-200 w-full py-2 px-4 rounded-md" name="" placeholder="Enter your email" style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                </div>
+                <div class="sign-input mb-3" >
+                    <label for="">Password</label>
+                    <div class="relative">
+                        <input type="password" class="mt-2 border border-gray-200 w-full py-2 px-4 rounded-md" name="" placeholder="Enter your Password"style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                        <button type="button" id="toggle-password-btn" class="toggle-password-btn  absolute end-4 top-4 text-lg text-[#357BAF] z-10">
+                            <i id="eye" class="far fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="sign-input mb-3" >
+                    <label for="">Confirm Password</label>
+                    <div class="relative">
+                        <input type="password" class="mt-2 border border-gray-200 w-full py-2 px-4 rounded-md" name="" placeholder="Confirm Password" style="box-shadow: 0px 0px 3px 0px #00000040;
+">
+                        <button type="button" id="toggle-password-btn" class="toggle-password-btn  absolute end-4 top-4 text-lg text-[#357BAF] z-10">
+                            <i id="eye" class="far fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                <button class="block bg-[#357BAF] w-28 h-10 text-white rounded-md mx-auto mt-2" style="box-shadow: 0px 0px 4px 0px #00000029;
+">Sign Up</button>
+                <p class="text-center mt-3">Have an account? <a href="" class="text-[#357BAF]">Sign In</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="../../assets/js/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="../../assets/js/script.js"></script>
+</body>
+</html>
